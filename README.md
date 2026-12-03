@@ -1,75 +1,74 @@
-# 🎓 Internship Management and Monitoring System (IMS)
+# Internship Management and Monitoring System (IMS)
 
-A full-stack Internship Management and Monitoring System developed as a demonstration and practice project. The application is designed to manage internship opportunities, student applications, progress reports, supervisor feedback, and evaluations through different user roles.
+A full-stack web application built to simplify and manage the internship process for students, companies, supervisors, and administrators.
 
-## 📌 Project Overview
+IMS brings the different stages of an internship into one platform, from browsing internship opportunities and submitting applications to tracking student progress and managing evaluations.
 
-The Internship Management and Monitoring System (IMS) provides a centralized platform where students can explore internship opportunities and apply for positions, companies can manage internship openings and applicants, supervisors can monitor student progress, and administrators can manage the overall system.
+This project was developed as a personal learning and practice project, with a focus on Java backend development using Spring Boot, REST APIs, and PostgreSQL.
 
-This project was developed to practice and demonstrate full-stack development, particularly Java backend development using Spring Boot and REST APIs.
+## About the Project
+
+Managing internships often involves multiple people and several steps. Students need to find opportunities and report their progress, companies need to handle applications, and supervisors need to keep track of student performance.
+
+The Internship Management and Monitoring System was built to bring these activities together in a single application. Each user has access to features based on their role, making it easier to manage the internship process.
 
 **Project Type:** Demo / Practice Project
 
-## ✨ Features
+## Features
 
-### 👨‍🎓 Student
-- Register and log in.
+### Student
+- Create an account and log in.
 - Browse available internship opportunities.
-- Apply for internships.
-- Upload CVs (PDF/DOCX).
-- Track application status.
+- Apply for internship positions.
+- Upload CVs in PDF or DOCX format.
+- Check application status.
 - Submit weekly progress reports.
 - View supervisor feedback and evaluations.
 
-### 🏢 Company
-- Manage company information.
-- Create and manage internship openings.
-- Set available seats and application deadlines.
-- View and manage student applications.
-- Download student CVs.
-- Accept or reject applicants.
-- Evaluate students.
+### Company
+- Manage company profile information.
+- Post new internship opportunities.
+- Set application deadlines and available positions.
+- View submitted student applications.
+- Download applicants' CVs.
+- Accept or reject applications.
+- Evaluate students during their internship.
 
-### 👨‍🏫 Supervisor
-- View assigned students.
-- Monitor student internship progress.
+### Supervisor
+- View students assigned to them.
+- Monitor internship progress.
 - Review weekly progress reports.
 - Provide feedback and guidance.
 - Evaluate student performance.
 
-### 🛠️ Administrator
-- View system statistics.
+### Administrator
+- View overall system statistics.
 - Manage user accounts.
+- Review company registration requests.
 - Approve or reject company registrations.
 - Assign supervisors to students.
-- Manage the overall internship process.
+- Oversee internship activities across the platform.
 
-## 🧰 Technologies Used
+## Technologies and Tools
 
-**Frontend**
-- React.js 19
-- Vite
-- Bootstrap 5
-- Axios
-- React Router
+The project uses the following technologies:
 
-**Backend**
-- Java 21
-- Spring Boot 3.5
-- Spring Security
-- Spring Data JPA
-- Hibernate
-- REST APIs
-- JWT Authentication
-- Maven
+| Area | Technologies |
+|---|---|
+| Frontend | React.js 19, Vite |
+| UI | Bootstrap 5 |
+| API Communication | Axios |
+| Routing | React Router |
+| Backend | Java 21, Spring Boot 3.5 |
+| Security | Spring Security, JWT |
+| ORM | Spring Data JPA, Hibernate |
+| Database | PostgreSQL |
+| Build Tool | Maven |
+| API Documentation | Swagger / OpenAPI |
 
-**Database**
-- PostgreSQL
+## Project Structure
 
-**API Documentation**
-- Swagger / OpenAPI
-
-## 🏗️ Project Structure
+The application is separated into frontend and backend directories to keep the code organized and make development easier.
 
 ```text
 IMS/
@@ -102,11 +101,11 @@ IMS/
 └── README.md
 ```
 
-## ⚙️ Getting Started
+## Running the Project Locally
 
-### Prerequisites
+### Requirements
 
-Make sure you have installed:
+Before running the application, make sure the following are installed:
 
 - Java 21 or later
 - Maven 3.9+
@@ -120,51 +119,51 @@ git clone YOUR_GITHUB_REPOSITORY_URL
 cd IMS
 ```
 
-### 2. Database Configuration
+### 2. Set Up the Database
 
-Create a PostgreSQL database:
+Open PostgreSQL or pgAdmin and create a database named `internship_db`.
 
 ```sql
 CREATE DATABASE internship_db;
 ```
 
-Configure your database credentials using environment variables:
+Configure the database connection using the following environment variables:
 
-```text
+```env
 DB_URL=jdbc:postgresql://localhost:5432/internship_db
 DB_USERNAME=postgres
 DB_PASSWORD=your_password
 ```
 
-### 3. Run the Backend
+Replace the username and password with your own PostgreSQL credentials.
 
-Navigate to the backend directory:
+### 3. Start the Backend
+
+Open a terminal and navigate to the backend folder.
 
 ```bash
 cd backend
 ```
 
-Run the Spring Boot application:
+Run the application using Maven:
 
 ```bash
 mvn spring-boot:run
 ```
 
-The backend will run at:
+Once started, the backend will be available at:
 
-```text
-http://localhost:8081
-```
+`http://localhost:8081`
 
-### 4. Run the Frontend
+### 4. Start the Frontend
 
-Open another terminal and navigate to the frontend directory:
+Open another terminal and navigate to the frontend folder.
 
 ```bash
 cd frontend
 ```
 
-Install dependencies:
+Install the required packages:
 
 ```bash
 npm install
@@ -176,62 +175,59 @@ Start the development server:
 npm run dev
 ```
 
-Open the application:
+Open the URL shown in your terminal. By default, Vite uses:
 
-```text
-http://localhost:5173
-```
+`http://localhost:5173`
 
 ### 5. API Documentation
 
-Swagger UI is available at:
+The backend API documentation can be accessed through Swagger UI:
 
-```text
-http://localhost:8081/swagger-ui.html
-```
+`http://localhost:8081/swagger-ui.html`
 
-## 🧪 Demo Accounts
+## Demo Login Credentials
 
-The project includes sample accounts for testing different user roles.
+The application provides sample accounts for testing the different user roles.
 
 | Role | Email |
 |---|---|
-| Admin | admin@college.edu |
+| Administrator | admin@college.edu |
 | Company | company@techcorp.com |
 | Supervisor | supervisor@college.edu |
 | Student | student@college.edu |
 
-**Demo Password:** `password123`
+**Password for all accounts:** `password123`
 
-*Note: Demo accounts are created only when the backend is started with `SEED_DEMO=true` and the database is empty. These credentials are intended for local demonstration only.*
+**Note:** Demo accounts are generated only when `SEED_DEMO=true` is enabled and the database is empty. These credentials are intended for local testing and demonstration.
 
-## 📚 Learning Objectives
+## What I Practiced
 
-Through this project, I explored and practiced:
+While working on this project, I focused on understanding how different parts of a full-stack application work together.
 
-- Java and Object-Oriented Programming.
-- Spring Boot application development.
-- REST API creation and integration.
-- Controller, Service and Repository architecture.
-- PostgreSQL database operations.
-- Spring Data JPA and Hibernate.
-- JWT authentication and Spring Security.
-- Role-based access control.
-- Frontend and backend integration.
-- API testing and documentation.
+Some of the main areas I worked with include:
 
-## ⚠️ Project Status
+- **Java and OOP:** Applying object-oriented programming concepts in application development.
+- **Spring Boot:** Building the backend and organizing application components.
+- **REST APIs:** Creating endpoints for communication between the frontend and backend.
+- **Layered Architecture:** Working with Controller, Service, and Repository layers.
+- **PostgreSQL:** Handling application data and database operations.
+- **JPA and Hibernate:** Managing database interactions through Java entities.
+- **Spring Security and JWT:** Implementing authentication and role-based access.
+- **Frontend Integration:** Connecting React components with backend APIs using Axios.
+- **Swagger and API Testing:** Exploring and testing backend endpoints.
 
-This is a **demo/practice project** created for learning and demonstrating full-stack application development.
+## Current Status
 
-It is not intended to be used as a production-ready internship management platform. Further improvements, testing, and security configurations would be required before real-world deployment.
+IMS is currently a demonstration and practice project. It was developed to improve my understanding of full-stack application development and to gain practical experience working with Java and Spring Boot.
 
-## 👨‍💻 Author
+The project is not intended for production use. Additional testing, validation, and security improvements would be needed before deploying it in a real-world environment.
+
+## About Me
 
 **Sohan Gurung**
 
-Interested in Java backend development, software engineering, and game development.
+I am interested in software development, particularly Java backend development and building applications that solve practical problems. I also have an interest in game development and enjoy learning new technologies through hands-on projects.
 
----
+Thanks for checking out my project!
 
-⭐ This project represents my learning and practical experience with full-stack application development.
+⭐ If you find this project interesting, feel free to explore the repository.
